@@ -1,48 +1,39 @@
 {
-  "fetched_at": "2026-12-10T01:39:21.278385Z",
-  "report_date": "2026-12-09",
+  "fetched_at": "2026-12-11T04:36:05.568448Z",
+  "report_date": "2026-12-10",
   "yesterday": [
     {
       "sessionSource": "(direct)",
       "sessionMedium": "(none)",
-      "sessions": "157",
-      "activeUsers": "135",
+      "sessions": "168",
+      "activeUsers": "133",
       "conversions": "2",
-      "purchaseRevenue": "105",
+      "purchaseRevenue": "139",
       "ecommercePurchases": "2"
     },
     {
-      "sessionSource": "youtube.com",
-      "sessionMedium": "referral",
-      "sessions": "45",
+      "sessionSource": "(data not available)",
+      "sessionMedium": "(data not available)",
+      "sessions": "41",
       "activeUsers": "40",
       "conversions": "0",
       "purchaseRevenue": "0",
       "ecommercePurchases": "0"
     },
     {
-      "sessionSource": "(data not available)",
-      "sessionMedium": "(data not available)",
-      "sessions": "42",
-      "activeUsers": "39",
-      "conversions": "1",
-      "purchaseRevenue": "195.5",
-      "ecommercePurchases": "1"
+      "sessionSource": "youtube.com",
+      "sessionMedium": "referral",
+      "sessions": "34",
+      "activeUsers": "31",
+      "conversions": "0",
+      "purchaseRevenue": "0",
+      "ecommercePurchases": "0"
     },
     {
       "sessionSource": "google",
       "sessionMedium": "organic",
-      "sessions": "23",
+      "sessions": "26",
       "activeUsers": "14",
-      "conversions": "1",
-      "purchaseRevenue": "39",
-      "ecommercePurchases": "1"
-    },
-    {
-      "sessionSource": "Klaviyo",
-      "sessionMedium": "email",
-      "sessions": "14",
-      "activeUsers": "5",
       "conversions": "0",
       "purchaseRevenue": "0",
       "ecommercePurchases": "0"
@@ -50,17 +41,17 @@
     {
       "sessionSource": "judgeme",
       "sessionMedium": "referral",
-      "sessions": "14",
+      "sessions": "18",
       "activeUsers": "2",
       "conversions": "0",
       "purchaseRevenue": "0",
       "ecommercePurchases": "0"
     },
     {
-      "sessionSource": "adhdgiftguide.com",
-      "sessionMedium": "referral",
+      "sessionSource": "Klaviyo",
+      "sessionMedium": "email",
       "sessions": "7",
-      "activeUsers": "5",
+      "activeUsers": "3",
       "conversions": "0",
       "purchaseRevenue": "0",
       "ecommercePurchases": "0"
@@ -69,25 +60,7 @@
       "sessionSource": "",
       "sessionMedium": "",
       "sessions": "5",
-      "activeUsers": "5",
-      "conversions": "0",
-      "purchaseRevenue": "0",
-      "ecommercePurchases": "0"
-    },
-    {
-      "sessionSource": "bing",
-      "sessionMedium": "organic",
-      "sessions": "3",
-      "activeUsers": "3",
-      "conversions": "0",
-      "purchaseRevenue": "0",
-      "ecommercePurchases": "0"
-    },
-    {
-      "sessionSource": "ig",
-      "sessionMedium": "social",
-      "sessions": "3",
-      "activeUsers": "3",
+      "activeUsers": "4",
       "conversions": "0",
       "purchaseRevenue": "0",
       "ecommercePurchases": "0"
@@ -95,7 +68,25 @@
     {
       "sessionSource": "(not set)",
       "sessionMedium": "(not set)",
-      "sessions": "2",
+      "sessions": "4",
+      "activeUsers": "4",
+      "conversions": "0",
+      "purchaseRevenue": "0",
+      "ecommercePurchases": "0"
+    },
+    {
+      "sessionSource": "adhdgiftguide.com",
+      "sessionMedium": "referral",
+      "sessions": "3",
+      "activeUsers": "1",
+      "conversions": "0",
+      "purchaseRevenue": "0",
+      "ecommercePurchases": "0"
+    },
+    {
+      "sessionSource": "chatgpt.com",
+      "sessionMedium": "ai-assistant",
+      "sessions": "3",
       "activeUsers": "2",
       "conversions": "0",
       "purchaseRevenue": "0",
@@ -104,35 +95,44 @@
     {
       "sessionSource": "(unassigned imported)",
       "sessionMedium": "(unassigned imported)",
-      "sessions": "1",
+      "sessions": "2",
       "activeUsers": "0",
-      "conversions": "1",
-      "purchaseRevenue": "39",
-      "ecommercePurchases": "1"
+      "conversions": "2",
+      "purchaseRevenue": "128",
+      "ecommercePurchases": "2"
     },
     {
-      "sessionSource": "chatgpt.com",
-      "sessionMedium": "ai-assistant",
-      "sessions": "1",
+      "sessionSource": "bing",
+      "sessionMedium": "organic",
+      "sessions": "2",
+      "activeUsers": "2",
+      "conversions": "0",
+      "purchaseRevenue": "0",
+      "ecommercePurchases": "0"
+    },
+    {
+      "sessionSource": "duckduckgo",
+      "sessionMedium": "organic",
+      "sessions": "2",
       "activeUsers": "1",
       "conversions": "0",
       "purchaseRevenue": "0",
       "ecommercePurchases": "0"
     },
     {
-      "sessionSource": "facebook.com",
+      "sessionSource": "ig",
+      "sessionMedium": "social",
+      "sessions": "2",
+      "activeUsers": "2",
+      "conversions": "0",
+      "purchaseRevenue": "0",
+      "ecommercePurchases": "0"
+    },
+    {
+      "sessionSource": "m.youtube.com",
       "sessionMedium": "referral",
-      "sessions": "1",
-      "activeUsers": "1",
-      "conversions": "0",
-      "purchaseRevenue": "0",
-      "ecommercePurchases": "0"
-    },
-    {
-      "sessionSource": "substack",
-      "sessionMedium": "email",
-      "sessions": "1",
-      "activeUsers": "1",
+      "sessions": "2",
+      "activeUsers": "2",
       "conversions": "0",
       "purchaseRevenue": "0",
       "ecommercePurchases": "0"
@@ -142,17 +142,17 @@
     {
       "sessionSource": "(direct)",
       "sessionMedium": "(none)",
-      "sessions": "840",
-      "activeUsers": "720",
-      "conversions": "9",
-      "purchaseRevenue": "456.75",
-      "ecommercePurchases": "9"
+      "sessions": "746",
+      "activeUsers": "612",
+      "conversions": "10",
+      "purchaseRevenue": "545.75",
+      "ecommercePurchases": "10"
     },
     {
       "sessionSource": "youtube.com",
       "sessionMedium": "referral",
-      "sessions": "493",
-      "activeUsers": "432",
+      "sessions": "390",
+      "activeUsers": "340",
       "conversions": "3",
       "purchaseRevenue": "170.18",
       "ecommercePurchases": "3"
@@ -160,16 +160,16 @@
     {
       "sessionSource": "google",
       "sessionMedium": "organic",
-      "sessions": "254",
-      "activeUsers": "147",
-      "conversions": "9",
-      "purchaseRevenue": "644.9",
-      "ecommercePurchases": "9"
+      "sessions": "241",
+      "activeUsers": "143",
+      "conversions": "8",
+      "purchaseRevenue": "707.4",
+      "ecommercePurchases": "8"
     },
     {
       "sessionSource": "judgeme",
       "sessionMedium": "referral",
-      "sessions": "98",
+      "sessions": "97",
       "activeUsers": "5",
       "conversions": "1",
       "purchaseRevenue": "95",
@@ -178,8 +178,8 @@
     {
       "sessionSource": "Klaviyo",
       "sessionMedium": "email",
-      "sessions": "71",
-      "activeUsers": "21",
+      "sessions": "62",
+      "activeUsers": "17",
       "conversions": "1",
       "purchaseRevenue": "94",
       "ecommercePurchases": "1"
@@ -187,26 +187,26 @@
     {
       "sessionSource": "(not set)",
       "sessionMedium": "(not set)",
-      "sessions": "48",
-      "activeUsers": "32",
-      "conversions": "7",
-      "purchaseRevenue": "278",
-      "ecommercePurchases": "7"
+      "sessions": "47",
+      "activeUsers": "38",
+      "conversions": "4",
+      "purchaseRevenue": "178",
+      "ecommercePurchases": "4"
     },
     {
       "sessionSource": "(data not available)",
       "sessionMedium": "(data not available)",
-      "sessions": "42",
-      "activeUsers": "39",
-      "conversions": "1",
-      "purchaseRevenue": "195.5",
-      "ecommercePurchases": "1"
+      "sessions": "41",
+      "activeUsers": "40",
+      "conversions": "0",
+      "purchaseRevenue": "0",
+      "ecommercePurchases": "0"
     },
     {
       "sessionSource": "adhdgiftguide.com",
       "sessionMedium": "referral",
-      "sessions": "31",
-      "activeUsers": "20",
+      "sessions": "29",
+      "activeUsers": "19",
       "conversions": "0",
       "purchaseRevenue": "0",
       "ecommercePurchases": "0"
@@ -214,8 +214,8 @@
     {
       "sessionSource": "m.youtube.com",
       "sessionMedium": "referral",
-      "sessions": "22",
-      "activeUsers": "22",
+      "sessions": "15",
+      "activeUsers": "15",
       "conversions": "0",
       "purchaseRevenue": "0",
       "ecommercePurchases": "0"
@@ -223,8 +223,8 @@
     {
       "sessionSource": "ig",
       "sessionMedium": "social",
-      "sessions": "15",
-      "activeUsers": "13",
+      "sessions": "13",
+      "activeUsers": "11",
       "conversions": "0",
       "purchaseRevenue": "0",
       "ecommercePurchases": "0"
@@ -239,6 +239,15 @@
       "ecommercePurchases": "0"
     },
     {
+      "sessionSource": "chatgpt.com",
+      "sessionMedium": "ai-assistant",
+      "sessions": "9",
+      "activeUsers": "8",
+      "conversions": "0",
+      "purchaseRevenue": "0",
+      "ecommercePurchases": "0"
+    },
+    {
       "sessionSource": "bing",
       "sessionMedium": "organic",
       "sessions": "8",
@@ -248,19 +257,10 @@
       "ecommercePurchases": "0"
     },
     {
-      "sessionSource": "chatgpt.com",
-      "sessionMedium": "ai-assistant",
-      "sessions": "8",
-      "activeUsers": "8",
-      "conversions": "0",
-      "purchaseRevenue": "0",
-      "ecommercePurchases": "0"
-    },
-    {
       "sessionSource": "patreon.com",
       "sessionMedium": "referral",
-      "sessions": "8",
-      "activeUsers": "7",
+      "sessions": "6",
+      "activeUsers": "5",
       "conversions": "0",
       "purchaseRevenue": "0",
       "ecommercePurchases": "0"
@@ -269,10 +269,19 @@
       "sessionSource": "",
       "sessionMedium": "",
       "sessions": "5",
-      "activeUsers": "5",
+      "activeUsers": "4",
       "conversions": "0",
       "purchaseRevenue": "0",
       "ecommercePurchases": "0"
+    },
+    {
+      "sessionSource": "(unassigned imported)",
+      "sessionMedium": "(unassigned imported)",
+      "sessions": "3",
+      "activeUsers": "0",
+      "conversions": "3",
+      "purchaseRevenue": "167",
+      "ecommercePurchases": "3"
     },
     {
       "sessionSource": "duckduckgo",
@@ -302,15 +311,6 @@
       "ecommercePurchases": "0"
     },
     {
-      "sessionSource": "linktr.ee",
-      "sessionMedium": "referral",
-      "sessions": "2",
-      "activeUsers": "2",
-      "conversions": "0",
-      "purchaseRevenue": "0",
-      "ecommercePurchases": "0"
-    },
-    {
       "sessionSource": "lm.facebook.com",
       "sessionMedium": "referral",
       "sessions": "2",
@@ -327,24 +327,6 @@
       "conversions": "0",
       "purchaseRevenue": "0",
       "ecommercePurchases": "0"
-    },
-    {
-      "sessionSource": "uk.search.yahoo.com",
-      "sessionMedium": "referral",
-      "sessions": "2",
-      "activeUsers": "2",
-      "conversions": "0",
-      "purchaseRevenue": "0",
-      "ecommercePurchases": "0"
-    },
-    {
-      "sessionSource": "(unassigned imported)",
-      "sessionMedium": "(unassigned imported)",
-      "sessions": "1",
-      "activeUsers": "0",
-      "conversions": "1",
-      "purchaseRevenue": "39",
-      "ecommercePurchases": "1"
     },
     {
       "sessionSource": "facebook.com",
@@ -390,80 +372,77 @@
       "conversions": "0",
       "purchaseRevenue": "0",
       "ecommercePurchases": "0"
-    },
-    {
-      "sessionSource": "yahoo",
-      "sessionMedium": "organic",
-      "sessions": "1",
-      "activeUsers": "1",
-      "conversions": "0",
-      "purchaseRevenue": "0",
-      "ecommercePurchases": "0"
     }
   ],
   "landing_pages": [
     {
       "landingPage": "/",
-      "sessions": "106",
+      "sessions": "96",
       "conversions": "0",
       "purchaseRevenue": "0"
     },
     {
       "landingPage": "",
-      "sessions": "54",
-      "conversions": "1",
-      "purchaseRevenue": "39"
+      "sessions": "56",
+      "conversions": "2",
+      "purchaseRevenue": "128"
     },
     {
       "landingPage": "/products/fidget-macaron",
-      "sessions": "36",
-      "conversions": "1",
-      "purchaseRevenue": "39"
-    },
-    {
-      "landingPage": "/collections/all",
-      "sessions": "23",
+      "sessions": "43",
       "conversions": "0",
       "purchaseRevenue": "0"
     },
     {
       "landingPage": "/collections/frontpage",
-      "sessions": "13",
+      "sessions": "20",
       "conversions": "0",
       "purchaseRevenue": "0"
     },
     {
-      "landingPage": "/products/cindells-handbag",
-      "sessions": "12",
-      "conversions": "1",
-      "purchaseRevenue": "50"
-    },
-    {
       "landingPage": "/products/fidget-hearts",
-      "sessions": "12",
+      "sessions": "17",
       "conversions": "0",
       "purchaseRevenue": "0"
     },
     {
       "landingPage": "/products/fidget-moons",
-      "sessions": "12",
-      "conversions": "1",
-      "purchaseRevenue": "195.5"
-    },
-    {
-      "landingPage": "/products/cindell-of-the-month-club",
-      "sessions": "5",
+      "sessions": "15",
       "conversions": "0",
       "purchaseRevenue": "0"
     },
     {
-      "landingPage": "/orders/7b2b4d7db4882eeb67f9988a6a605594",
-      "sessions": "3",
+      "landingPage": "/products/cindells-handbag",
+      "sessions": "11",
+      "conversions": "1",
+      "purchaseRevenue": "50"
+    },
+    {
+      "landingPage": "/products/cindell-of-the-month-club",
+      "sessions": "6",
       "conversions": "0",
       "purchaseRevenue": "0"
     },
     {
       "landingPage": "/products/big-fidget-macaron",
+      "sessions": "5",
+      "conversions": "0",
+      "purchaseRevenue": "0"
+    },
+    {
+      "landingPage": "/pages/about-us",
+      "sessions": "4",
+      "conversions": "0",
+      "purchaseRevenue": "0"
+    },
+    {
+      "landingPage": "/orders",
+      "sessions": "3",
+      "conversions": "0",
+      "purchaseRevenue": "0"
+    },
+    {
+      "landingPage": "/orders/21b7170969b791b0e61b879999493b7f",
       "sessions": "3",
       "conversions": "0",
       "purchaseRevenue": "0"
@@ -475,20 +454,14 @@
       "purchaseRevenue": "0"
     },
     {
-      "landingPage": "/products/fidget-newton",
+      "landingPage": "/products/dark-side-of-the-fidget-moon",
       "sessions": "3",
       "conversions": "0",
       "purchaseRevenue": "0"
     },
     {
-      "landingPage": "/orders",
-      "sessions": "2",
-      "conversions": "0",
-      "purchaseRevenue": "0"
-    },
-    {
-      "landingPage": "/orders/37952b290f6d9490a9e08f2d083e3c95",
-      "sessions": "2",
+      "landingPage": "/products/pride-moons",
+      "sessions": "3",
       "conversions": "0",
       "purchaseRevenue": "0"
     }
